@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; }
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 0%, rgba(204, 251, 241, .55), transparent 25rem),
+    radial-gradient(circle at 95% 30%, rgba(255, 237, 213, .55), transparent 26rem),
+    #f8f7f2;
+  color: #1c1917;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection { background: #99f6e4; color: #042f2e; }
+
+button, a, input, textarea, select { -webkit-tap-highlight-color: transparent; }
